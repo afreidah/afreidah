@@ -28,11 +28,11 @@ Infrastructure & Platform Engineering · [website](https://alexfreidah.com)
 <td><strong><a href="https://github.com/afreidah/cloudflare-log-collector">cloudflare-log-collector</a></strong><br>Polls Cloudflare for firewall events, HTTP traffic, account audit logs, and real browser Core Web Vitals, shipping them to Loki and Prometheus with every cycle traced to Tempo.</td>
 </tr>
 <tr>
-<td width="80" align="center"><a href="https://github.com/afreidah/munchbox-hashi-upgrade"><img src="munchbox-hashi-upgrade.png" width="66" alt="munchbox-hashi-upgrade"></a></td>
-<td><strong><a href="https://github.com/afreidah/munchbox-hashi-upgrade">munchbox-hashi-upgrade</a></strong><br>Resumable rolling upgrades for Nomad, Consul, and Vault, with task order and health gates based on dynamically discovered cluster topology. Used to upgrade Munchbox live: Nomad over 12 hosts, Consul over 17, Vault over 3.</td>
-</tr>
-<tr>
 <td width="80" align="center"><a href="https://nomad-temporal-jobs.munchbox.cc"><img src="nomad-temporal-jobs.png" width="76" alt="nomad-temporal-jobs"></a></td>
 <td><strong><a href="https://github.com/afreidah/nomad-temporal-jobs">nomad-temporal-jobs</a></strong><br>Seven Temporal workers running ten scheduled jobs against the cluster: on-demand CI runners that exist only while a job is queued, Raft snapshots, image scanning, ACME and GitHub token renewal, and storage reclamation, all traced with OpenTelemetry.</td>
+</tr>
+<tr>
+<td width="80" align="center"><a href="https://github.com/afreidah/munchbox-hashi-upgrade"><img src="munchbox-hashi-upgrade.png" width="66" alt="munchbox-hashi-upgrade"></a></td>
+<td><strong><a href="https://github.com/afreidah/munchbox-hashi-upgrade">munchbox-hashi-upgrade</a></strong><br>Resumable rolling upgrades for Nomad, Consul, and Vault, with task order and health gates based on dynamically discovered cluster topology. Used to upgrade Munchbox live: Nomad over 12 hosts, Consul over 17, Vault over 3.</td>
 </tr>
 </table>
