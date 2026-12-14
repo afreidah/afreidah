@@ -13,7 +13,7 @@ Infrastructure & Platform Engineering · [website](https://alexfreidah.com)
 </tr>
 <tr>
 <td width="80" align="center"><a href="https://vagabond.munchbox.cc"><img src="vagabond.png" width="54" alt="vagabond"></a></td>
-<td><strong><a href="https://github.com/afreidah/vagabond">vagabond</a></strong><br>Compute broker for short-lived workloads: describe a job once in Nomad-style HCL and it runs on Cloud Run, Lambda, or your own machines. (early prototype, still taking shape)</td>
+<td><strong><a href="https://github.com/afreidah/vagabond">vagabond</a></strong><br>Compute broker for short-lived jobs described once in Nomad-style HCL. For each task it rejects backends that fail the job's constraints, cost limit, or quota, scores the rest, runs it on the best fit, and collects the result. Backends are provider plugins: Google Cloud Run and Cloud Build, IBM Code Engine, AWS Lambda, OCI Functions, and your own agent nodes running containers or Firecracker microVMs.</td>
 </tr>
 <tr>
 <td width="80" align="center"><a href="https://g3.munchbox.cc"><img src="g3.png" width="80" alt="g3"></a></td>
