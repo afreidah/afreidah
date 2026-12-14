@@ -24,6 +24,10 @@ Infrastructure & Platform Engineering · [website](https://alexfreidah.com)
 <td><strong><a href="https://github.com/afreidah/munchbox">munchbox</a></strong><br>Hybrid-cloud homelab running Nomad, Consul, and Vault across bare metal, Proxmox VMs, and Oracle Cloud free-tier nodes linked over WireGuard. The other projects spun out of it.</td>
 </tr>
 <tr>
+<td width="80" align="center"><a href="https://cloudflare-log-collector.munchbox.cc"><img src="cloudflare-log-collector.png" width="80" alt="cloudflare-log-collector"></a></td>
+<td><strong><a href="https://github.com/afreidah/cloudflare-log-collector">cloudflare-log-collector</a></strong><br>Polls Cloudflare for firewall events, HTTP traffic, account audit logs, and real browser Core Web Vitals, shipping them to Loki and Prometheus with every cycle traced to Tempo.</td>
+</tr>
+<tr>
 <td width="80" align="center"><a href="https://github.com/afreidah/munchbox-hashi-upgrade"><img src="munchbox-hashi-upgrade.png" width="66" alt="munchbox-hashi-upgrade"></a></td>
 <td><strong><a href="https://github.com/afreidah/munchbox-hashi-upgrade">munchbox-hashi-upgrade</a></strong><br>Resumable rolling upgrades for Nomad, Consul, and Vault, with task order and health gates based on dynamically discovered cluster topology. Used to upgrade Munchbox live: Nomad over 12 hosts, Consul over 17, Vault over 3.</td>
 </tr>
